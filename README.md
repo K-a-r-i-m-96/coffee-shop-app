@@ -1,17 +1,97 @@
-# flutter_task_7
+# Coffee Shop App
 
-A new Flutter project.
+A mobile coffee shopping app UI built with Flutter. The app includes authentication screens, a coffee catalog, shopping cart, and bottom navigation.
+
+## Features
+
+- Login and registration screens
+- Coffee product catalog
+- Add coffee items to the cart
+- Display cart items and calculate the subtotal
+- Bottom navigation for home, cart, favorites, and profile
+- Custom icon support with SVG assets
+
+## Built With
+
+- [Flutter](https://flutter.dev/)
+- [Dart](https://dart.dev/)
+- [flutter_svg](https://pub.dev/packages/flutter_svg)
+
+## Project Structure
+
+```text
+lib/
+├── models/          # Data models
+├── views/           # Application screens
+├── widgets/         # Reusable UI components
+└── main.dart        # Application entry point
+
+assets/
+├── icons/           # SVG interface icons
+└── images/          # Coffee and UI images
+```
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+- [Flutter SDK](https://docs.flutter.dev/get-started/install)
+- A connected device or emulator
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Installation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone the repository:
+
+```bash
+git clone https://github.com/K-a-r-i-m-96/coffee-shop-app.git
+cd coffee-shop-app
+```
+
+2. Install dependencies:
+
+```bash
+flutter pub get
+```
+
+3. Run the app:
+
+```bash
+flutter run
+```
+
+## Available Screens
+
+- Login
+- Registration
+- Home and coffee catalog
+- Shopping cart
+- Bottom navigation
+
+## Assets
+
+The app uses local PNG and SVG assets stored in:
+
+- `assets/images/`
+- `assets/icons/`
+
+## Development
+
+Run the Flutter analyzer:
+
+```bash
+flutter analyze
+```
+
+Run widget tests:
+
+```bash
+flutter test
+```
+
+## Author
+
+**Karim**
+
+## License
+
+No license has been added yet.
