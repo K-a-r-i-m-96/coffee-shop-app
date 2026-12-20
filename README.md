@@ -31,6 +31,18 @@ assets/
 └── images/          # Coffee and UI images
 ```
 
+
+
+## Screenshots
+
+| Login | Register | Home |
+| --- | --- | --- |
+| <img src="screenshots/login.png" width="220" /> | <img src="screenshots/register.png" width="220" /> | <img src="screenshots/home.png" width="220" /> |
+
+| Cart | Checkout |
+| --- | --- |
+| <img src="screenshots/cart.png" width="220" /> | <img src="screenshots/checkout.png" width="220" /> |
+
 ## Getting Started
 
 ### Prerequisites
